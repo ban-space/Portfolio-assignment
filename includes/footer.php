@@ -1,0 +1,1 @@
+<?php // Shared footer placeholder ?>
