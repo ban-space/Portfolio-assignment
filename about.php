@@ -1,1 +1,0 @@
-<?php // About page placeholder ?>

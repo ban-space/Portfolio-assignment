@@ -1,1 +1,0 @@
-<?php // Skills page placeholder ?>

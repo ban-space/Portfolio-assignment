@@ -1,1 +1,0 @@
-<?php // Learning page placeholder ?>

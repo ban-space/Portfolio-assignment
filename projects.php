@@ -1,1 +1,0 @@
-<?php // Projects page placeholder ?>
