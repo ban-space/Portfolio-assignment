@@ -462,20 +462,27 @@
     font-weight: 600;
 }
 
-.project-link-placeholder {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    color: rgba(91, 107, 99, 0.85);
-    font-size: 12px;
-    font-style: italic;
-    font-weight: 600;
+.project-store-link {
+    display: grid;
+    width: 44px;
+    height: 44px;
+    flex: 0 0 auto;
+    place-items: center;
+    border: 1px solid rgba(25, 35, 31, 0.15);
+    border-radius: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    transition: border-color 150ms ease, color 150ms ease;
 }
 
-.project-link-placeholder__icon {
+.project-store-link:hover {
+    border-color: var(--forest);
+    color: var(--forest);
+}
+
+.project-store-link svg {
     width: 18px;
     height: 18px;
-    flex: 0 0 auto;
 }
 
 .featured-work a:focus-visible {
