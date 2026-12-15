@@ -63,6 +63,20 @@
             </div>
         </section>
 
+        <section class="recent-videos" aria-labelledby="recent-videos-title">
+            <div class="recent-videos__container">
+                <div class="recent-videos__heading">
+                    <div>
+                        <p class="recent-videos__eyebrow">From the channel</p>
+                        <h2 id="recent-videos-title">Recent videos</h2>
+                    </div>
+                    <a class="recent-videos__channel-link" href="https://youtube.com/@ban_tech" target="_blank" rel="noopener noreferrer">View all videos</a>
+                </div>
+                <p class="recent-videos__status" data-video-status role="status" aria-live="polite">Loading the latest videos…</p>
+                <ol class="recent-videos__grid" data-video-list aria-label="Latest five YouTube videos"></ol>
+            </div>
+        </section>
+
         <section class="learning-topics" aria-labelledby="topics-title">
             <div class="learning-topics__container">
                 <h2 id="topics-title" class="learning-topics__title">What the channel covers</h2>
@@ -130,6 +144,8 @@
             </div>
         </div>
     </footer>
+    <script src="assets/js/youtube-config.local.js" defer></script>
+    <script src="assets/js/learning.js" defer></script>
     <script src="assets/js/footer.js" defer></script>
 </body>
 </html>
