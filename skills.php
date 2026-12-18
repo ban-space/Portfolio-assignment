@@ -13,42 +13,7 @@
 
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="site-header">
-        <div class="site-nav">
-            <a class="brand" href="index.html" aria-label="Ban-Tech home">
-                <img class="brand-image" src="assets/images/logo.png" alt="">
-                <span class="brand-name">Ban-Tech</span>
-            </a>
-            <nav class="desktop-nav" aria-label="Primary navigation">
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="skills.html" aria-current="page">Skills</a></li>
-                    <li><a href="learning.html">Learning</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </nav>
-            <div class="header-actions">
-                <a href="contact.html" class="header-cta">Get in touch</a>
-                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu"
-                    aria-label="Open menu">
-                    <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
-                </button>
-            </div>
-        </div>
-        <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="skills.html" aria-current="page">Skills</a></li>
-                <li><a href="learning.html">Learning</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li class="mobile-cta-item"><a href="contact.html" class="mobile-cta">Get in touch</a></li>
-            </ul>
-        </nav>
-    </header>
+    <?php include __DIR__ . "/includes/header.php"; ?>
     <main id="main-content">
         <section class="skills-intro" aria-labelledby="skills-title">
             <div class="skills-intro__container">

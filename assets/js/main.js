@@ -1,27 +1,39 @@
+const header = document.querySelector('.site-header');
 const menuButton = document.querySelector('.menu-toggle');
-const mobileMenu = document.querySelector('#mobile-menu');
+const mainNav = document.querySelector('.main-nav');
 
-if (menuButton && mobileMenu) {
-    const closeMenu = () => {
-        menuButton.setAttribute('aria-expanded', 'false');
-        menuButton.setAttribute('aria-label', 'Open menu');
-        mobileMenu.hidden = true;
+if (header && menuButton && mainNav) {
+    const setMenuOpen = (isOpen) => {
+        mainNav.classList.toggle('is-open', isOpen);
+        menuButton.setAttribute('aria-expanded', String(isOpen));
+        menuButton.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
     };
 
+    menuButton.setAttribute('aria-controls', mainNav.id);
+    setMenuOpen(false);
+    header.classList.add('menu-ready');
+
     menuButton.addEventListener('click', () => {
-        const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
-        menuButton.setAttribute('aria-expanded', String(!isOpen));
-        menuButton.setAttribute('aria-label', isOpen ? 'Open menu' : 'Close menu');
-        mobileMenu.hidden = isOpen;
+        setMenuOpen(menuButton.getAttribute('aria-expanded') !== 'true');
     });
 
-    mobileMenu.querySelectorAll('a').forEach((link) => {
-        link.addEventListener('click', closeMenu);
+    mainNav.querySelectorAll('a').forEach((link) => {
+        const currentPage = window.location.pathname.split('/').pop() || 'index.php';
+        const linkPage = link.getAttribute('href');
+        if (linkPage === currentPage || (currentPage === 'index.php' && linkPage === 'index.html')) {
+            link.setAttribute('aria-current', 'page');
+        } else {
+            link.removeAttribute('aria-current');
+        }
+        link.addEventListener('click', () => setMenuOpen(false));
     });
 
     document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape') closeMenu();
+        if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+            setMenuOpen(false);
+            menuButton.focus();
+        }
     });
 
-    window.matchMedia('(min-width: 1024px)').addEventListener('change', closeMenu);
+    window.matchMedia('(min-width: 1024px)').addEventListener('change', () => setMenuOpen(false));
 }

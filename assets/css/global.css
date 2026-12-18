@@ -1,1 +1,10 @@
-/* Shared site styles placeholder */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;600&display=swap');
+
+:root {
+    --paper: #f7f6f1;
+    --ink: #19231f;
+    --forest: #176b4d;
+    --citrus: #d3e66b;
+    --muted: #5b6b63;
+    --line: #dcdcd2;
+}
