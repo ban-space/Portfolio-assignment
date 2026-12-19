@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="assets/css/pages/home.css">
     <link rel="stylesheet" href="assets/css/shared/header.css">
     <link rel="stylesheet" href="assets/css/shared/footer.css">
+    <link rel="stylesheet" href="assets/css/global.css">
     <script src="assets/js/main.js" defer></script>
 </head>
 
