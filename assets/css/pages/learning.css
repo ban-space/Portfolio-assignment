@@ -31,17 +31,6 @@
     text-transform: uppercase;
 }
 
-.learning-intro__index {
-    color: var(--muted);
-    font-variant-numeric: tabular-nums;
-}
-
-.learning-intro__rule {
-    width: 32px;
-    height: 1px;
-    background: rgba(23, 107, 77, 0.4);
-}
-
 .learning-intro h1 {
     max-width: 16ch;
     margin: 0;
@@ -312,6 +301,7 @@
 }
 
 @media (min-width: 640px) {
+
     .learning-intro__container,
     .learning-topics__container,
     .learning-next-step__container {

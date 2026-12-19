@@ -23,16 +23,6 @@
     text-transform: uppercase;
 }
 
-.skills-intro__index {
-    color: var(--muted);
-    font-variant-numeric: tabular-nums;
-}
-
-.skills-intro__rule {
-    width: 32px;
-    height: 1px;
-    background: rgba(23, 107, 77, 0.4);
-}
 
 .skills-intro h1 {
     max-width: 18ch;
@@ -171,7 +161,7 @@
     line-height: 1.15;
 }
 
-.skills-learning__copy > p:last-child {
+.skills-learning__copy>p:last-child {
     max-width: 48ch;
     margin: 10px 0 0;
     color: var(--muted);

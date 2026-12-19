@@ -18,8 +18,7 @@
         <section class="skills-intro">
             <div class="skills-intro__container">
                 <div>
-                    <p class="skills-intro__eyebrow"><span class="skills-intro__index">03</span><span
-                            class="skills-intro__rule"></span>Skills &amp; tools</p>
+                    <p class="skills-intro__eyebrow">Skills &amp; tools</p>
                     <h1 id="skills-title">Tools I use to build and explore.</h1>
                 </div>
                 <p class="skills-intro__lede">A growing set of technologies across software development, design, and

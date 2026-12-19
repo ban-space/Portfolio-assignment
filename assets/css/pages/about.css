@@ -23,17 +23,6 @@
     text-transform: uppercase;
 }
 
-.page-intro__index {
-    color: var(--muted);
-    font-variant-numeric: tabular-nums;
-}
-
-.page-intro__rule {
-    width: 32px;
-    height: 1px;
-    background: rgba(23, 107, 77, 0.4);
-}
-
 .page-intro__title {
     max-width: 16ch;
     margin: 0;
@@ -108,7 +97,7 @@
     background: var(--line);
 }
 
-.about-facts > div {
+.about-facts>div {
     padding: 24px;
     background: var(--paper);
 }

@@ -18,8 +18,7 @@
         <section class="page-intro">
             <div class="page-intro__container">
                 <div>
-                    <p class="page-intro__eyebrow"><span class="page-intro__index">01</span><span
-                            class="page-intro__rule"></span>About</p>
+                    <p class="page-intro__eyebrow">About</p>
                     <h1 id="about-title" class="page-intro__title">From circuits to code.</h1>
                 </div>
                 <p class="page-intro__lede">A student, a builder, and someone who likes explaining how things work.</p>

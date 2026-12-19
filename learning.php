@@ -18,8 +18,7 @@
         <section class="learning-intro">
             <div class="learning-intro__container">
                 <div>
-                    <p class="learning-intro__eyebrow"><span class="learning-intro__index">04</span><span
-                            class="learning-intro__rule"></span>Learning &amp; videos</p>
+                    <p class="learning-intro__eyebrow">Learning &amp; videos</p>
                     <h1 id="learning-title">Practical lessons on YouTube.</h1>
                 </div>
                 <div class="learning-intro__aside">
