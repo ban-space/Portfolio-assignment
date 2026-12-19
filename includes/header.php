@@ -6,12 +6,12 @@
         </a>
         <nav class="main-nav" id="main-nav">
             <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="learning.html">Learning</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="index.php">Home</a></li>
+                <li><a href="about.php">About</a></li>
+                <li><a href="projects.php">Projects</a></li>
+                <li><a href="skills.php">Skills</a></li>
+                <li><a href="learning.php">Learning</a></li>
+                <li><a href="contact.php">Contact</a></li>
             </ul>
         </nav>
         <div class="header-actions">
