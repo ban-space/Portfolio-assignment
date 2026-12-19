@@ -10,6 +10,10 @@
     <link rel="stylesheet" href="assets/css/shared/footer.css">
     <link rel="stylesheet" href="assets/css/global.css">
     <script src="assets/js/main.js" defer></script>
+
+    <script src="assets/js/youtube-config.local.js" defer></script>
+    <script src="assets/js/learning.js" defer></script>
+    <script src="assets/js/footer.js" defer></script>
 </head>
 
 <body>
@@ -83,9 +87,6 @@
         </section>
     </main>
     <?php include __DIR__ . "/includes/footer.php"; ?>
-    <script src="assets/js/youtube-config.local.js" defer></script>
-    <script src="assets/js/learning.js" defer></script>
-    <script src="assets/js/footer.js" defer></script>
 </body>
 
 </html>

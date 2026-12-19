@@ -11,6 +11,8 @@
     <link rel="stylesheet" href="assets/css/global.css">
     <link rel="stylesheet" href="assets/css/pages/projects.css">
     <script src="assets/js/main.js" defer></script>
+
+    <script src="assets/js/footer.js" defer></script>
 </head>
 
 <body>
@@ -110,7 +112,6 @@
         </section>
     </main>
     <?php include __DIR__ . "/includes/footer.php"; ?>
-    <script src="assets/js/footer.js" defer></script>
 </body>
 
 </html>
