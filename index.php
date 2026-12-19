@@ -16,11 +16,10 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <?php include __DIR__ . "/includes/header.php"; ?>
     <main id="main-content">
-        <section class="hero" aria-labelledby="hero-title">
-            <img class="hero__background" src="assets/images/hero-bg.jpg" alt="" aria-hidden="true">
-            <div class="hero__overlay" aria-hidden="true"></div>
+        <section class="hero">
+            <img class=" hero__background" src="assets/images/hero-bg.jpg" alt="" aria-hidden="true">
+            <div class="hero__overlay"></div>
             <div class="hero__inner">
-                <p class="hero__badge"><span aria-hidden="true"></span>Student · Builder · Educator</p>
                 <h1 id="hero-title">Building useful software. <span>Sharing</span> what I learn.</h1>
                 <p class="hero__description">
                     Ban-Tech is where I put the apps and libraries I build as a Software Engineering student,
@@ -28,8 +27,8 @@
                 </p>
                 <div class="hero__actions">
                     <a class="hero__button hero__button--primary" href="projects.html">Explore projects</a>
-                    <a class="hero__button hero__button--secondary" href="https://youtube.com/@ban_tech" target="_blank"
-                        rel="noopener noreferrer">
+                    <a class="hero__button hero__button--secondary" href="https://youtube.com/@ban_tech"
+                        target="_blank">
                         <span aria-hidden="true">▶</span> Watch on YouTube
                     </a>
                 </div>
@@ -37,52 +36,43 @@
                     University · Year 3</p>
             </div>
         </section>
-        <section class="home-overview" aria-label="Explore Ban-Tech">
+        <section class="home-overview">
             <div class="home-overview__container">
                 <ul class="home-overview__list">
-                    <li>
-                        <a class="home-overview__card" href="about.html">
-                            <span class="home-overview__label">About</span>
-                            <span class="home-overview__title">From circuits to code</span>
-                            <span class="home-overview__description">Software Engineering student at Bahir Dar
-                                University with an interest that started in hardware and robotics.</span>
-                            <span class="home-overview__link">Go to About
-                                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <path d="M7 17 17 7M8 7h9v9"></path>
-                                </svg>
-                            </span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="home-overview__card" href="skills.html">
-                            <span class="home-overview__label">Skills</span>
-                            <span class="home-overview__title">Tools and technologies</span>
-                            <span class="home-overview__description">Languages, mobile, data, design, and hardware tools
-                                I work with—plus what I’m learning now.</span>
-                            <span class="home-overview__link">Go to Skills
-                                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <path d="M7 17 17 7M8 7h9v9"></path>
-                                </svg>
-                            </span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="home-overview__card" href="learning.html">
-                            <span class="home-overview__label">Learning</span>
-                            <span class="home-overview__title">Lessons on YouTube</span>
-                            <span class="home-overview__description">Amharic C++ lessons, beginner AI guidance, and AI
-                                tool tutorials on BanTech.</span>
-                            <span class="home-overview__link">Go to Learning
-                                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <path d="M7 17 17 7M8 7h9v9"></path>
-                                </svg>
-                            </span>
-                        </a>
-                    </li>
+                    <?php
+                    $overviewCards = [
+                        [
+                            "label" => "Projects",
+                            "title" => "Software I’ve built.",
+                            "description" => "A collection of apps and libraries I’ve built as a Software Engineering student.",
+                            "link" => "projects.html"
+                        ],
+                        [
+                            "label" => "Skills",
+                            "title" => "Tools and technologies",
+                            "description" => "Languages, mobile, data, design, and hardware tools I work with.",
+                            "link" => "skills.html"
+                        ],
+                        [
+                            "label" => "Learning",
+                            "title" => "Teaching what I learn",
+                            "description" => "Explore my technology lessons on YouTube.",
+                            "link" => "learning.html"
+                        ]
+                    ];
+
+                    foreach ($overviewCards as $card) {
+                        $label = $card["label"];
+                        $title = $card["title"];
+                        $description = $card["description"];
+                        $link = $card["link"];
+                        include __DIR__ . "/includes/overview-card.php";
+                    }
+                    ?>
                 </ul>
             </div>
         </section>
-        <section class="featured-work" aria-labelledby="featured-work-title">
+        <section class="featured-work">
             <div class="featured-work__container">
                 <div class="featured-work__heading">
                     <div>
@@ -106,14 +96,13 @@
                             <p class="project-card__summary">A local-first study planner with weekly schedules, focus
                                 timer sessions, and progress tracking.</p>
                             <div class="project-card__bottom">
-                                <ul class="project-card__tags" aria-label="Project tags">
+                                <ul class="project-card__tags">
                                     <li>Study planner</li>
                                     <li>Local-first</li>
                                 </ul>
                                 <a class="project-store-link"
                                     href="https://play.google.com/store/apps/details?id=com.banspace.focusforage"
-                                    target="_blank" rel="noopener noreferrer"
-                                    aria-label="Open FocusForage on Google Play">
+                                    target="_blank">
                                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                                         <path fill="currentColor"
                                             d="M3.5 2.6 13 12 3.5 21.4c-.3-.3-.5-.7-.5-1.2V3.8c0-.5.2-.9.5-1.2Z" />
@@ -136,14 +125,13 @@
                             <p class="project-card__summary">A learning app organized by subject and chapter, with
                                 practice questions and related video lessons.</p>
                             <div class="project-card__bottom">
-                                <ul class="project-card__tags" aria-label="Project tags">
+                                <ul class="project-card__tags">
                                     <li>Education</li>
                                     <li>Practice</li>
                                 </ul>
                                 <a class="project-store-link"
                                     href="https://play.google.com/store/apps/details?id=com.banspace.ethiostudy&amp;pcampaignid=web_share"
-                                    target="_blank" rel="noopener noreferrer"
-                                    aria-label="Open EthioStudy on Google Play">
+                                    target="_blank">
                                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                                         <path fill="currentColor"
                                             d="M3.5 2.6 13 12 3.5 21.4c-.3-.3-.5-.7-.5-1.2V3.8c0-.5.2-.9.5-1.2Z" />
@@ -166,13 +154,13 @@
                             <p class="project-card__summary">An app for discovering Ethiopian Christian hymns, reading
                                 lyrics, listening to audio, and saving songs for offline access.</p>
                             <div class="project-card__bottom">
-                                <ul class="project-card__tags" aria-label="Project tags">
+                                <ul class="project-card__tags">
                                     <li>Audio</li>
                                     <li>Offline</li>
                                 </ul>
                                 <a class="project-store-link"
                                     href="https://play.google.com/store/apps/details?id=com.banspace.mezmurapp&amp;pcampaignid=web_share"
-                                    target="_blank" rel="noopener noreferrer" aria-label="Open Mezmur on Google Play">
+                                    target="_blank">
                                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                                         <path fill="currentColor"
                                             d="M3.5 2.6 13 12 3.5 21.4c-.3-.3-.5-.7-.5-1.2V3.8c0-.5.2-.9.5-1.2Z" />
