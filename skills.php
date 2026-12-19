@@ -13,14 +13,13 @@
 </head>
 
 <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
     <?php include __DIR__ . "/includes/header.php"; ?>
     <main id="main-content">
-        <section class="skills-intro" aria-labelledby="skills-title">
+        <section class="skills-intro">
             <div class="skills-intro__container">
                 <div>
                     <p class="skills-intro__eyebrow"><span class="skills-intro__index">03</span><span
-                            class="skills-intro__rule" aria-hidden="true"></span>Skills &amp; tools</p>
+                            class="skills-intro__rule"></span>Skills &amp; tools</p>
                     <h1 id="skills-title">Tools I use to build and explore.</h1>
                 </div>
                 <p class="skills-intro__lede">A growing set of technologies across software development, design, and
@@ -28,16 +27,16 @@
             </div>
         </section>
 
-        <section class="skills-content" aria-label="Tools and technologies">
+        <section class="skills-content">
             <div class="skills-content__container">
                 <ul class="skills-grid">
                     <li>
                         <article class="skill-card">
                             <div class="skill-card__top"><span class="skill-card__number">01</span><span
-                                    class="skill-card__mark" aria-hidden="true">&lt;/&gt;</span></div>
+                                    class="skill-card__mark">&lt;/&gt;</span></div>
                             <h2>Programming</h2>
                             <p>Languages and web technologies I work with.</p>
-                            <ul class="skill-tags" aria-label="Programming technologies">
+                            <ul class="skill-tags">
                                 <li>TypeScript</li>
                                 <li>Python</li>
                                 <li>C++</li>
@@ -49,10 +48,10 @@
                     <li>
                         <article class="skill-card">
                             <div class="skill-card__top"><span class="skill-card__number">02</span><span
-                                    class="skill-card__mark" aria-hidden="true">◇</span></div>
+                                    class="skill-card__mark">◇</span></div>
                             <h2>Mobile development</h2>
                             <p>Tools for building mobile applications.</p>
-                            <ul class="skill-tags" aria-label="Mobile development technologies">
+                            <ul class="skill-tags">
                                 <li>React Native</li>
                                 <li>Expo</li>
                             </ul>
@@ -61,10 +60,10 @@
                     <li>
                         <article class="skill-card">
                             <div class="skill-card__top"><span class="skill-card__number">03</span><span
-                                    class="skill-card__mark" aria-hidden="true">▦</span></div>
+                                    class="skill-card__mark">▦</span></div>
                             <h2>Data</h2>
                             <p>A relational database technology.</p>
-                            <ul class="skill-tags" aria-label="Data technologies">
+                            <ul class="skill-tags">
                                 <li>PostgreSQL</li>
                                 <li>Convex</li>
                             </ul>
@@ -73,10 +72,10 @@
                     <li>
                         <article class="skill-card">
                             <div class="skill-card__top"><span class="skill-card__number">04</span><span
-                                    class="skill-card__mark" aria-hidden="true">✳</span></div>
+                                    class="skill-card__mark">✳</span></div>
                             <h2>Design &amp; media</h2>
                             <p>Tools for interface design and image editing.</p>
-                            <ul class="skill-tags" aria-label="Design and media tools">
+                            <ul class="skill-tags">
                                 <li>Figma</li>
                                 <li>Photoshop</li>
                                 <li>Lightroom</li>
@@ -86,10 +85,10 @@
                     <li>
                         <article class="skill-card">
                             <div class="skill-card__top"><span class="skill-card__number">05</span><span
-                                    class="skill-card__mark" aria-hidden="true">⌘</span></div>
+                                    class="skill-card__mark">⌘</span></div>
                             <h2>Tools &amp; hardware</h2>
                             <p>Version control and physical computing.</p>
-                            <ul class="skill-tags" aria-label="Tools and hardware">
+                            <ul class="skill-tags">
                                 <li>Git/GitHub</li>
                                 <li>Arduino</li>
                             </ul>
@@ -99,14 +98,14 @@
             </div>
         </section>
 
-        <section class="skills-learning" aria-labelledby="skills-learning-title">
+        <section class="skills-learning">
             <div class="skills-learning__container">
                 <div class="skills-learning__copy">
                     <p class="skills-learning__eyebrow">In my current course</p>
                     <h2 id="skills-learning-title">Learning by building.</h2>
                     <p>This semester, I’m learning the foundations of web design and programming.</p>
                 </div>
-                <ul class="skills-learning__tags" aria-label="Current course topics">
+                <ul class="skills-learning__tags">
                     <li>HTML</li>
                     <li>CSS</li>
                     <li>JavaScript</li>
@@ -115,7 +114,7 @@
             </div>
         </section>
 
-        <section class="skills-next-step" aria-label="Explore projects">
+        <section class="skills-next-step">
             <div class="skills-next-step__container">
                 <p>See how I put these tools to use.</p>
                 <a href="projects.html">Explore projects</a>

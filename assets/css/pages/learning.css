@@ -220,12 +220,6 @@
     line-height: 1.45;
 }
 
-.recent-video-card a:focus-visible,
-.recent-videos__channel-link:focus-visible {
-    outline: 2px solid var(--forest);
-    outline-offset: 3px;
-}
-
 .learning-topics {
     border-bottom: 1px solid var(--line);
 }
@@ -315,11 +309,6 @@
 .learning-button--secondary:hover {
     border-color: rgba(25, 35, 31, 0.4);
     background: #fff;
-}
-
-.learning-button:focus-visible {
-    outline: 2px solid var(--forest);
-    outline-offset: 3px;
 }
 
 @media (min-width: 640px) {

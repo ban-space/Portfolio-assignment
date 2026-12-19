@@ -230,11 +230,6 @@
     background: #11523a;
 }
 
-.skills-next-step a:focus-visible {
-    outline: 2px solid var(--forest);
-    outline-offset: 3px;
-}
-
 @media (min-width: 640px) {
     .skills-intro__container {
         padding: 80px 32px 64px;

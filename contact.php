@@ -13,7 +13,6 @@
 </head>
 
 <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
     <?php include __DIR__ . "/includes/header.php"; ?>
     <main id="main-content">
         <!-- Add contact page content here. -->

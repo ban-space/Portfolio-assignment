@@ -240,12 +240,6 @@
     background: #11523a;
 }
 
-.projects-grid a:focus-visible,
-.projects-next-step a:focus-visible {
-    outline: 2px solid var(--forest);
-    outline-offset: 3px;
-}
-
 @media (min-width: 640px) {
     .projects-intro__container {
         padding: 80px 32px 64px;

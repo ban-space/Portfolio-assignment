@@ -13,25 +13,23 @@
 </head>
 
 <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
     <?php include __DIR__ . "/includes/header.php"; ?>
     <main id="main-content">
-        <section class="page-intro" aria-labelledby="about-title">
+        <section class="page-intro">
             <div class="page-intro__container">
                 <div>
                     <p class="page-intro__eyebrow"><span class="page-intro__index">01</span><span
-                            class="page-intro__rule" aria-hidden="true"></span>About</p>
+                            class="page-intro__rule"></span>About</p>
                     <h1 id="about-title" class="page-intro__title">From circuits to code.</h1>
                 </div>
                 <p class="page-intro__lede">A student, a builder, and someone who likes explaining how things work.</p>
             </div>
         </section>
 
-        <section class="about-content" aria-label="About Biniyam">
+        <section class="about-content">
             <div class="about-content__container">
                 <figure class="about-portrait">
-                    <img class="about-portrait__image" src="assets/images/biniyam-portrait.png"
-                        alt="Portrait of Biniyam Gebreselassie">
+                    <img class="about-portrait__image" src="assets/images/biniyam-portrait.png">
                     <figcaption><strong>Biniyam Gebreselassie</strong> · Ban-Tech</figcaption>
                 </figure>
 
@@ -49,8 +47,7 @@
                         </div>
                         <div>
                             <dt>Path</dt>
-                            <dd class="about-facts__path">Hardware <span aria-hidden="true">→</span> Robotics <span
-                                    aria-hidden="true">→</span> Software</dd>
+                            <dd class="about-facts__path">Hardware <span>→</span> Robotics <span>→</span> Software</dd>
                         </div>
                         <div class="about-facts__wide">
                             <dt>What I do</dt>
@@ -58,7 +55,7 @@
                         </div>
                     </dl>
 
-                    <p class="about-learning"><span aria-hidden="true"></span>Currently learning HTML, CSS, JavaScript,
+                    <p class="about-learning"><span></span>Currently learning HTML, CSS, JavaScript,
                         and PHP.</p>
 
                     <div class="about-actions">

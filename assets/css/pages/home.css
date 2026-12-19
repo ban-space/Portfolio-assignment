@@ -115,11 +115,6 @@
     font-weight: 700;
 }
 
-.hero__button:focus-visible {
-    outline: 2px solid var(--citrus);
-    outline-offset: 4px;
-}
-
 @media (min-width: 640px) {
     .hero__inner {
         min-height: 680px;
@@ -185,11 +180,6 @@
 
 .home-overview__card:hover {
     border-color: rgba(25, 35, 31, 0.3);
-}
-
-.home-overview__card:focus-visible {
-    outline: 2px solid var(--forest);
-    outline-offset: 3px;
 }
 
 .home-overview__label {
@@ -445,11 +435,6 @@
 .project-store-link svg {
     width: 18px;
     height: 18px;
-}
-
-.featured-work a:focus-visible {
-    outline: 2px solid var(--forest);
-    outline-offset: 3px;
 }
 
 @media (min-width: 640px) {

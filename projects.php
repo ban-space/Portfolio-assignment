@@ -13,10 +13,9 @@
 </head>
 
 <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
     <?php include __DIR__ . "/includes/header.php"; ?>
     <main id="main-content">
-        <section class="projects-intro" aria-labelledby="projects-title">
+        <section class="projects-intro">
             <div class="projects-intro__container">
                 <div>
                     <p class="projects-intro__eyebrow">Selected projects</p>

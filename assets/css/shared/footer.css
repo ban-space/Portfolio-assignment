@@ -105,11 +105,6 @@
     fill: currentColor;
 }
 
-.site-footer a:focus-visible {
-    outline: 2px solid var(--citrus);
-    outline-offset: 3px;
-}
-
 @media (min-width: 640px) {
     .footer-container {
         padding: 56px 32px;

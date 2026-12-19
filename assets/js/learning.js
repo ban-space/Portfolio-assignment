@@ -20,12 +20,10 @@ function createVideoCard(video) {
     link.href = `https://www.youtube.com/watch?v=${encodeURIComponent(videoId)}`;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
-    link.setAttribute('aria-label', `Watch ${title} on YouTube`);
 
     const image = document.createElement('img');
     image.className = 'recent-video-card__thumbnail';
     image.src = thumbnail;
-    image.alt = '';
     image.loading = 'lazy';
     image.decoding = 'async';
 

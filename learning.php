@@ -13,14 +13,13 @@
 </head>
 
 <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
     <?php include __DIR__ . "/includes/header.php"; ?>
     <main id="main-content">
-        <section class="learning-intro" aria-labelledby="learning-title">
+        <section class="learning-intro">
             <div class="learning-intro__container">
                 <div>
                     <p class="learning-intro__eyebrow"><span class="learning-intro__index">04</span><span
-                            class="learning-intro__rule" aria-hidden="true"></span>Learning &amp; videos</p>
+                            class="learning-intro__rule"></span>Learning &amp; videos</p>
                     <h1 id="learning-title">Practical lessons on YouTube.</h1>
                 </div>
                 <div class="learning-intro__aside">
@@ -28,7 +27,7 @@
                         much of it in Amharic, aimed at beginners.</p>
                     <a class="learning-button learning-button--primary" href="https://youtube.com/@ban_tech"
                         target="_blank" rel="noopener noreferrer">
-                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <svg viewBox="0 0 24 24">
                             <path
                                 d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z" />
                         </svg>
@@ -38,7 +37,7 @@
             </div>
         </section>
 
-        <section class="recent-videos" aria-labelledby="recent-videos-title">
+        <section class="recent-videos">
             <div class="recent-videos__container">
                 <div class="recent-videos__heading">
                     <div>
@@ -48,13 +47,13 @@
                     <a class="recent-videos__channel-link" href="https://youtube.com/@ban_tech" target="_blank"
                         rel="noopener noreferrer">View all videos</a>
                 </div>
-                <p class="recent-videos__status" data-video-status role="status" aria-live="polite">Loading the latest
+                <p class="recent-videos__status" data-video-status>Loading the latest
                     videos…</p>
-                <ol class="recent-videos__grid" data-video-list aria-label="Latest five YouTube videos"></ol>
+                <ol class="recent-videos__grid" data-video-list></ol>
             </div>
         </section>
 
-        <section class="learning-topics" aria-labelledby="topics-title">
+        <section class="learning-topics">
             <div class="learning-topics__container">
                 <h2 id="topics-title" class="learning-topics__title">What the channel covers</h2>
                 <ol class="learning-topics__grid">
@@ -77,7 +76,7 @@
             </div>
         </section>
 
-        <section class="learning-next-step" aria-label="Suggest a lesson">
+        <section class="learning-next-step">
             <div class="learning-next-step__container">
                 <p>Have a topic you’d like explained?</p>
                 <a class="learning-button learning-button--secondary" href="contact.html">Suggest a lesson</a>

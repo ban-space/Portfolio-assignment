@@ -1,7 +1,7 @@
 <header class="site-header">
     <div class="site-nav">
         <a class="brand" href="index.php">
-            <img class="brand-image" src="assets/images/logo.png" alt="">
+            <img class="brand-image" src="assets/images/logo.png">
             <span class="brand-name">Bna-Tech</span>
         </a>
         <nav class="main-nav" id="main-nav">

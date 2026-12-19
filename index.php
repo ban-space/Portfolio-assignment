@@ -14,11 +14,10 @@
 </head>
 
 <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
     <?php include __DIR__ . "/includes/header.php"; ?>
     <main id="main-content">
         <section class="hero">
-            <img class=" hero__background" src="assets/images/hero-bg.jpg" alt="">
+            <img class=" hero__background" src="assets/images/hero-bg.jpg">
             <div class="hero__overlay"></div>
             <div class="hero__inner">
                 <h1 id="hero-title">Building useful software. <span>Sharing</span> what I learn.</h1>
@@ -80,7 +79,7 @@
                         <h2 id="featured-work-title">A few things I’ve built.</h2>
                     </div>
                     <a class="featured-work__all-link" href="projects.php">See all six projects
-                        <svg viewBox="0 0 24 24" focusable="false">
+                        <svg viewBox="0 0 24 24">
                             <path d="M7 17 17 7M8 7h9v9"></path>
                         </svg>
                     </a>

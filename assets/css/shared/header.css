@@ -147,26 +147,6 @@
     transform: translateY(-6px) rotate(-45deg);
 }
 
-.skip-link {
-    position: absolute;
-    top: -60px;
-    left: 12px;
-    z-index: 50;
-    padding: 10px 14px;
-    border-radius: 8px;
-    background: var(--ink);
-    color: var(--paper);
-}
-
-.skip-link:focus {
-    top: 12px;
-}
-
-:focus-visible {
-    outline: 2px solid var(--forest);
-    outline-offset: 3px;
-}
-
 @media (max-width: 1023px) {
     .site-nav {
         flex-wrap: wrap;
