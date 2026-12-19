@@ -38,27 +38,6 @@
     text-align: center;
 }
 
-.hero__badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    margin: 0 0 28px;
-    padding: 6px 14px;
-    border: 1px solid rgba(247, 246, 241, 0.2);
-    border-radius: 999px;
-    background: rgba(25, 35, 31, 0.4);
-    color: rgba(247, 246, 241, 0.88);
-    font-size: 13px;
-    font-weight: 600;
-}
-
-.hero__badge span {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--citrus);
-}
-
 .hero h1 {
     max-width: 15ch;
     margin: 0;
@@ -278,6 +257,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     .home-overview__card,
     .home-overview__link svg {
         transition: none;
@@ -304,24 +284,6 @@
     justify-content: space-between;
     gap: 24px;
     margin-bottom: 40px;
-}
-
-.featured-work__eyebrow {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin: 0 0 16px;
-    color: var(--forest);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-}
-
-.featured-work__eyebrow span {
-    width: 32px;
-    height: 1px;
-    background: rgba(23, 107, 77, 0.4);
 }
 
 .featured-work__heading h2 {

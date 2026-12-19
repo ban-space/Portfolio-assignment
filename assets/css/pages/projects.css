@@ -23,17 +23,6 @@
     text-transform: uppercase;
 }
 
-.projects-intro__index {
-    color: var(--muted);
-    font-variant-numeric: tabular-nums;
-}
-
-.projects-intro__rule {
-    width: 32px;
-    height: 1px;
-    background: rgba(23, 107, 77, 0.4);
-}
-
 .projects-intro h1 {
     max-width: 16ch;
     margin: 0;

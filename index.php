@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="assets/css/shared/header.css">
     <link rel="stylesheet" href="assets/css/shared/footer.css">
     <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/pages/projects.css">
     <script src="assets/js/main.js" defer></script>
 </head>
 
@@ -17,7 +18,7 @@
     <?php include __DIR__ . "/includes/header.php"; ?>
     <main id="main-content">
         <section class="hero">
-            <img class=" hero__background" src="assets/images/hero-bg.jpg" alt="" aria-hidden="true">
+            <img class=" hero__background" src="assets/images/hero-bg.jpg" alt="">
             <div class="hero__overlay"></div>
             <div class="hero__inner">
                 <h1 id="hero-title">Building useful software. <span>Sharing</span> what I learn.</h1>
@@ -26,10 +27,10 @@
                     and the practical technology lessons I share on YouTube.
                 </p>
                 <div class="hero__actions">
-                    <a class="hero__button hero__button--primary" href="projects.html">Explore projects</a>
+                    <a class="hero__button hero__button--primary" href="projects.php">Explore projects</a>
                     <a class="hero__button hero__button--secondary" href="https://youtube.com/@ban_tech"
                         target="_blank">
-                        <span aria-hidden="true">▶</span> Watch on YouTube
+                        <span>▶</span> Watch on YouTube
                     </a>
                 </div>
                 <p class="hero__meta"><strong>Biniyam Gebreselassie</strong> · Software Engineering, Bahir Dar
@@ -45,19 +46,19 @@
                             "label" => "Projects",
                             "title" => "Software I’ve built.",
                             "description" => "A collection of apps and libraries I’ve built as a Software Engineering student.",
-                            "link" => "projects.html"
+                            "link" => "projects.php"
                         ],
                         [
                             "label" => "Skills",
                             "title" => "Tools and technologies",
                             "description" => "Languages, mobile, data, design, and hardware tools I work with.",
-                            "link" => "skills.html"
+                            "link" => "skills.php"
                         ],
                         [
                             "label" => "Learning",
                             "title" => "Teaching what I learn",
                             "description" => "Explore my technology lessons on YouTube.",
-                            "link" => "learning.html"
+                            "link" => "learning.php"
                         ]
                     ];
 
@@ -76,104 +77,36 @@
             <div class="featured-work__container">
                 <div class="featured-work__heading">
                     <div>
-                        <p class="featured-work__eyebrow"><span aria-hidden="true"></span>Featured work</p>
                         <h2 id="featured-work-title">A few things I’ve built.</h2>
                     </div>
-                    <a class="featured-work__all-link" href="projects.html">See all six projects
-                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <a class="featured-work__all-link" href="projects.php">See all six projects
+                        <svg viewBox="0 0 24 24" focusable="false">
                             <path d="M7 17 17 7M8 7h9v9"></path>
                         </svg>
                     </a>
                 </div>
-                <ul class="featured-work__list">
-                    <li>
-                        <article class="project-card">
-                            <div class="project-card__top">
-                                <span class="project-card__number">01</span>
-                                <span class="project-card__kind">App</span>
-                            </div>
-                            <h3>FocusForage</h3>
-                            <p class="project-card__summary">A local-first study planner with weekly schedules, focus
-                                timer sessions, and progress tracking.</p>
-                            <div class="project-card__bottom">
-                                <ul class="project-card__tags">
-                                    <li>Study planner</li>
-                                    <li>Local-first</li>
-                                </ul>
-                                <a class="project-store-link"
-                                    href="https://play.google.com/store/apps/details?id=com.banspace.focusforage"
-                                    target="_blank">
-                                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                        <path fill="currentColor"
-                                            d="M3.5 2.6 13 12 3.5 21.4c-.3-.3-.5-.7-.5-1.2V3.8c0-.5.2-.9.5-1.2Z" />
-                                        <path fill="currentColor" d="m3.5 2.6 12.2 6.6L13 12 3.5 2.6Z" />
-                                        <path fill="currentColor" d="M3.5 21.4 13 12l2.7 2.8-12.2 6.6Z" />
-                                        <path fill="currentColor"
-                                            d="m15.7 9.2 4.8 2.6c1 .5 1 1.3 0 1.8l-4.8 2.6L13 12l2.7-2.8Z" />
-                                    </svg>
-                                </a>
-                            </div>
-                        </article>
-                    </li>
-                    <li>
-                        <article class="project-card">
-                            <div class="project-card__top">
-                                <span class="project-card__number">02</span>
-                                <span class="project-card__kind">App</span>
-                            </div>
-                            <h3>EthioStudy</h3>
-                            <p class="project-card__summary">A learning app organized by subject and chapter, with
-                                practice questions and related video lessons.</p>
-                            <div class="project-card__bottom">
-                                <ul class="project-card__tags">
-                                    <li>Education</li>
-                                    <li>Practice</li>
-                                </ul>
-                                <a class="project-store-link"
-                                    href="https://play.google.com/store/apps/details?id=com.banspace.ethiostudy&amp;pcampaignid=web_share"
-                                    target="_blank">
-                                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                        <path fill="currentColor"
-                                            d="M3.5 2.6 13 12 3.5 21.4c-.3-.3-.5-.7-.5-1.2V3.8c0-.5.2-.9.5-1.2Z" />
-                                        <path fill="currentColor" d="m3.5 2.6 12.2 6.6L13 12 3.5 2.6Z" />
-                                        <path fill="currentColor" d="M3.5 21.4 13 12l2.7 2.8-12.2 6.6Z" />
-                                        <path fill="currentColor"
-                                            d="m15.7 9.2 4.8 2.6c1 .5 1 1.3 0 1.8l-4.8 2.6L13 12l2.7-2.8Z" />
-                                    </svg>
-                                </a>
-                            </div>
-                        </article>
-                    </li>
-                    <li>
-                        <article class="project-card">
-                            <div class="project-card__top">
-                                <span class="project-card__number">03</span>
-                                <span class="project-card__kind">App</span>
-                            </div>
-                            <h3>Mezmur <span lang="am">(መዝሙር)</span></h3>
-                            <p class="project-card__summary">An app for discovering Ethiopian Christian hymns, reading
-                                lyrics, listening to audio, and saving songs for offline access.</p>
-                            <div class="project-card__bottom">
-                                <ul class="project-card__tags">
-                                    <li>Audio</li>
-                                    <li>Offline</li>
-                                </ul>
-                                <a class="project-store-link"
-                                    href="https://play.google.com/store/apps/details?id=com.banspace.mezmurapp&amp;pcampaignid=web_share"
-                                    target="_blank">
-                                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                        <path fill="currentColor"
-                                            d="M3.5 2.6 13 12 3.5 21.4c-.3-.3-.5-.7-.5-1.2V3.8c0-.5.2-.9.5-1.2Z" />
-                                        <path fill="currentColor" d="m3.5 2.6 12.2 6.6L13 12 3.5 2.6Z" />
-                                        <path fill="currentColor" d="M3.5 21.4 13 12l2.7 2.8-12.2 6.6Z" />
-                                        <path fill="currentColor"
-                                            d="m15.7 9.2 4.8 2.6c1 .5 1 1.3 0 1.8l-4.8 2.6L13 12l2.7-2.8Z" />
-                                    </svg>
-                                </a>
-                            </div>
-                        </article>
-                    </li>
-                </ul>
+                <div class="projects-list-container">
+                    <ul class="projects-grid">
+                        <?php
+                        $projects = require __DIR__ . "/data/projects.php";
+                        require_once __DIR__ . "/utils/project-icons.php";
+
+                        for ($i = 0; $i < 3; $i++) {
+                            $projectNumber = $projects[$i]["number"];
+                            $projectName = $projects[$i]["name"];
+                            $projectStatus = $projects[$i]["status"];
+                            $projectKind = $projects[$i]["kind"];
+                            $projectSummary = $projects[$i]["summary"];
+                            $projectTag1 = $projects[$i]["tag1"];
+                            $projectTag2 = $projects[$i]["tag2"];
+                            $projectLink = $projects[$i]["link"];
+                            $projectIcon = $projects[$i]["icon"];
+
+                            include __DIR__ . "/includes/projectCard.php";
+                        }
+                        ?>
+                    </ul>
+                </div>
             </div>
         </section>
     </main>
